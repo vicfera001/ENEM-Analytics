@@ -1,0 +1,24 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Dados brutos e tratados
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credenciais e configurações locais
+.env
+*.env
+
+# Banco e arquivos temporários
+*.sql~
+*.log
+*.tmp
+
+# Power BI e Tableau temporários
+~$*
