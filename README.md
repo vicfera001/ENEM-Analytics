@@ -104,6 +104,23 @@ Power BI
 - Git version control.
 - Public GitHub repository.
 
+## Power BI Dashboard Preview
+
+The first Power BI dashboard presents the performance and ranking of public schools in São Caetano do Sul based on the ENEM 2025 microdata.
+
+![Public Schools Dashboard](docs/images/dashboard-public-schools.png)
+
+The dashboard includes:
+
+- Average overall ENEM score
+- Average Mathematics score
+- Average essay score
+- Number of students with complete results
+- Public-school ranking
+- Interactive school selection
+
+The interactive Power BI version may be published in a future update.
+
 ## Data Source
 
 Official ENEM 2025 Microdata, published by the Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira — INEP.
